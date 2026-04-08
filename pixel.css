@@ -1,0 +1,19 @@
+div{
+    height:20px;
+    width:65px;
+    background-color:yellow;
+    border-width: 4px;
+    border-color: red;
+    border-style: dotted;
+}
+h1{
+    height:50px;
+    width:150px;
+    background-color: aquamarine;
+    border-width: 4px;
+    border-style: dashed;
+    border-color: blue;
+    text-align: center;
+    margin:20px;
+
+}

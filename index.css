@@ -1,0 +1,15 @@
+ *{
+    color:red;
+}
+#headingone{
+    color:yellow;
+}
+.myclass{
+    color:rgb(54, 54, 210);
+}
+button{
+    color:chocolate;
+}
+#box{
+    background-color: darkgreen;
+}
